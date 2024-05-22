@@ -14,6 +14,14 @@ Check the **native-interface-lvgl-with-flow** example. There is a Readme file wi
 
 ![image](https://github.com/eez-open/studio/assets/449788/84c8c26c-e966-42c5-8010-2367e5eb75c4)
 
+## After adding a Button to the page, on clicking it the properties in general tab show only name, no field for label is there.
+
+You need to add Label as a child to Button like this:
+
+![image](https://github.com/eez-open/studio/assets/449788/93ca27b0-bff6-4d45-9356-4b88c32a0a65)
+
+[lvgl_button_test.zip](https://github.com/eez-open/studio/files/15404281/lvgl_button_test.zip)
+
 # Dashboard
 
 ## Question 1
