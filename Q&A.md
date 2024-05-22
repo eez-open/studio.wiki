@@ -22,6 +22,13 @@ You need to add Label as a child to Button like this:
 
 [lvgl_button_test.zip](https://github.com/eez-open/studio/files/15404281/lvgl_button_test.zip)
 
+## Why I'm getting "fatal error: lvgl/lvgl.h: No such file or directory" when compiling Studio generated source files?
+
+Depending on the build system/configuration, `lvgl.h` can be included either as `lvgl/lvgl.h` or just `lvgl.h` (when `LV_LVGL_H_INCLUDE_SIMPLE` is defined). There is an option in Settings - Build to select this for generated files:
+
+![image](https://github.com/eez-open/studio/assets/449788/cf4a54bf-03e4-4dae-98d6-5813cbf1e0a9)
+
+
 # Dashboard
 
 ## Question 1
