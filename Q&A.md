@@ -31,16 +31,19 @@ Depending on the build system/configuration, `lvgl.h` can be included either as 
 
 # Dashboard
 
-## Question 1
+## Can I work with JSON?
 
-Answer 1
+Check this:
 
-## Question 2
+- [JSONParse](https://www.envox.eu/eez-studio-docs/action-dashboard-specific-jsonparse/)
+- [JSONStringify](https://www.envox.eu/eez-studio-docs/action-dashboard-specific-jsonstringify/)
 
-Answer 2
+Also, new in version 0.14.0:
 
-## Question 3
-
-Answer 3
+- [A new variable type for JSON values ...](https://github.com/eez-open/studio/issues/382)
 
 # EEZ Framework
+
+## Where can I download eez-framework library?
+
+https://github.com/eez-open/eez-framework
