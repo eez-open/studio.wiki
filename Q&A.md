@@ -1,5 +1,3 @@
-# General
-
 # LVGL
 
 ## How variables and user actions works in project **without** EEZ Flow?
