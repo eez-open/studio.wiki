@@ -26,6 +26,17 @@ Depending on the build system/configuration, `lvgl.h` can be included either as 
 
 ![image](https://github.com/eez-open/studio/assets/449788/cf4a54bf-03e4-4dae-98d6-5813cbf1e0a9)
 
+## How to fix an error "undefined reference to `native_vars`" in file `/eez/core/value.cpp`?
+
+You are missing either `flow_def.c` or `//${eez-studio LVGL_NATIVE_VARS_TABLE_DEF}` inside that file:
+
+![image](https://github.com/eez-open/studio/assets/449788/ee346022-2474-4fb2-9ccb-d63751e63ef9)
+
+When you create a new "LVGL with EEZ Flow" project everything is already there. But, if you opened some old project it is possible that something is missing. Also if you converted LVGL project without EEZ Flow support by click this:
+
+![image](https://github.com/eez-open/studio/assets/449788/d455333f-2e32-48ea-9027-1303433f1605)
+
+then you will not have correct file templates (this is already reported [#366](https://github.com/eez-open/studio/issues/366) and [#377](https://github.com/eez-open/studio/issues/377)). So, to be sure that everything is there you can copy all the file templates from a newly created project and paste it into your project.
 
 # Dashboard
 
