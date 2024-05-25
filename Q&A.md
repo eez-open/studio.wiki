@@ -1,5 +1,17 @@
 # LVGL
 
+## What is difference between "LVGL" and "LVGL with EEZ Flow" project templates?
+
+When creating a new LVGL project there are two main options:
+
+![image](https://github.com/eez-open/studio/assets/449788/b9dc6d7a-f9db-4f9b-985a-e4e48e879c0b)
+
+The difference between these templates is that one uses [EEZ Flow](https://www.envox.eu/eez-studio-docs/13-eez-flow/) and the other does not. 
+
+With EEZ Flow you can implement basic logic of your application, like changing screens, setting widget properties and working with variables. When you decide to use EEZ Flow, please note that you must link with the [eez-framework](https://github.com/eez-open/eez-framework) library.
+
+If you don't want to use EEZ-Flow you can still define variables that can update Widget content and user actions that can be attached to event handlers. 
+
 ## How variables and user actions works in project **without** EEZ Flow?
 
 Check the **native-interface-lvgl-no-flow** example. There is a Readme file with the explanations:
