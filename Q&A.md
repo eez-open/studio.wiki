@@ -24,6 +24,14 @@ Check the **native-interface-lvgl-with-flow** example. There is a Readme file wi
 
 ![image](https://github.com/eez-open/studio/assets/449788/84c8c26c-e966-42c5-8010-2367e5eb75c4)
 
+# What does native stand for? What's the opposite thing? Any document explaining those things?
+
+Native stands for "implemented in C or C++" - i.e. not managed/implemented by the [EEZ Flow](https://www.envox.eu/eez-studio-docs/13-eez-flow/) engine. 
+
+We support "native variables" where get variable and set variable functions must be implemented in C or C++ by you as opposed to the flow variables where they are managed by the flow engine (still you can access these variables from your native, i.e. C or C++ code). 
+
+Also, we support "native user actions" where action is implemented in C or C++ as opposed to the user actions that are implemented by using EEZ Flow.
+
 ## After adding a Button to the page, on clicking it the properties in general tab show only name, no field for label is there.
 
 You need to add Label as a child to Button like this:
