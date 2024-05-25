@@ -24,7 +24,7 @@ Check the **native-interface-lvgl-with-flow** example. There is a Readme file wi
 
 ![image](https://github.com/eez-open/studio/assets/449788/84c8c26c-e966-42c5-8010-2367e5eb75c4)
 
-## What does native stand for? What's the opposite thing? Any document explaining those things?
+## What does native stand for? What's the opposite thing?
 
 Native stands for "implemented in C or C++" - i.e. not managed/implemented by the [EEZ Flow](https://www.envox.eu/eez-studio-docs/13-eez-flow/) engine. 
 
