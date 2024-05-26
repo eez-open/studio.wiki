@@ -67,7 +67,7 @@ then you will not have correct file templates (this is already reported [#366](h
 
 ## Can I use EEZ Flow in my Arduino project?
 
-Yes. You need [eez-framework](https://github.com/eez-open/eez-framework) library. Check [#361](https://github.com/eez-open/studio/issues/361).
+Yes. You will need [eez-framework](https://github.com/eez-open/eez-framework) library. Check [#361](https://github.com/eez-open/studio/issues/361).
 
 # Dashboard
 
