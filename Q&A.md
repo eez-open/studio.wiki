@@ -58,6 +58,10 @@ When you create a new "LVGL with EEZ Flow" project everything is already there. 
 
 then you will not have correct file templates (this is already reported [#366](https://github.com/eez-open/studio/issues/366) and [#377](https://github.com/eez-open/studio/issues/377)). So, to be sure that everything is there you can copy all the file templates from a newly created project and paste it into your project.
 
+## How to fix an error "ui.c:7:1: error: unknown type name 'ActionExecFunc'"?
+
+If you have this error, then it means that you do not have a most recent file templates from which source code is generated. So, to be sure that everything is there you can copy all the file templates from a newly created project and paste it into your project.
+
 # Dashboard
 
 ## Can I work with JSON?
