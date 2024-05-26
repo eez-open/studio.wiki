@@ -62,7 +62,8 @@ then you will not have correct file templates (this is already reported [#366](h
 
 ## How to fix an error "ui.c:7:1: error: unknown type name 'ActionExecFunc'"?
 
-If you have this error, then it means that you do not have a most recent file templates from which source code is generated - check the previous question.
+- Make sure you do have a most recent file templates from which source code is generated - check the previous question.
+- Make sure you define EEZ_FOR_LVGL, [check this](https://github.com/eez-open/eez-framework?tab=readme-ov-file#for-lvgl-users).
 
 # Dashboard
 
