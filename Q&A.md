@@ -65,6 +65,10 @@ then you will not have correct file templates (this is already reported [#366](h
 - Make sure you do have a most recent file templates from which source code is generated - [check the previous question](https://github.com/eez-open/studio/wiki/Q&A#how-to-fix-an-error-undefined-reference-to-native_vars-in-file-eezcorevaluecpp).
 - Make sure you define EEZ_FOR_LVGL, [check this](https://github.com/eez-open/eez-framework?tab=readme-ov-file#for-lvgl-users).
 
+## Can I use EEZ Flow in my Arduino project?
+
+Yes. You need [eez-framework](https://github.com/eez-open/eez-framework) library. Check [#361](https://github.com/eez-open/studio/issues/361).
+
 # Dashboard
 
 ## Can I work with JSON?
