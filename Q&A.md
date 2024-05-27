@@ -73,6 +73,14 @@ Yes. You will need [eez-framework](https://github.com/eez-open/eez-framework) li
 
 [Check this.](https://github.com/eez-open/studio/issues/311#issuecomment-1986932418)
 
+## Why font is not visible on my device where in Studio simulator (Run button) is visible?
+
+You need to enable fonts in lv_conf.h:
+
+```
+![image](https://github.com/eez-open/studio/assets/449788/ae238094-edf7-4cf8-93f8-1555ea2a394d)
+```
+
 # Dashboard
 
 ## Can I work with JSON?
