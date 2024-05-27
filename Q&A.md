@@ -81,6 +81,10 @@ You need to enable fonts in lv_conf.h:
 ![image](https://github.com/eez-open/studio/assets/449788/ae238094-edf7-4cf8-93f8-1555ea2a394d)
 ```
 
+## Why "Transform zoom" style doesn't work on my device where in Studio simulator (Run button) it works?
+
+Not all hardware supports all the features available in LVGL. This depends on display driver capabilities and `lv_conf.h` settings. Please, ask the question on [LVGL forum](https://forum.lvgl.io/) about your hardware platform capabilities.
+
 # Dashboard
 
 ## Can I work with JSON?
