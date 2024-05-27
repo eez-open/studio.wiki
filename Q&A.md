@@ -69,6 +69,10 @@ then you will not have correct file templates (this is already reported [#366](h
 
 Yes. You will need [eez-framework](https://github.com/eez-open/eez-framework) library. Check [#361](https://github.com/eez-open/studio/issues/361).
 
+## I'm getting error "ImportError: Need pypng package" when building project for LVGL 9.0?
+
+[Check this.](https://github.com/eez-open/studio/issues/311#issuecomment-1986932418)
+
 # Dashboard
 
 ## Can I work with JSON?
