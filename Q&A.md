@@ -78,7 +78,7 @@ Yes. You will need [eez-framework](https://github.com/eez-open/eez-framework) li
 You need to enable fonts in lv_conf.h:
 
 ```
-![image](https://github.com/eez-open/studio/assets/449788/ae238094-edf7-4cf8-93f8-1555ea2a394d)
+![image](https://github.com/eez-open/studio/assets/449788/b34a7110-8eac-4f73-bdb2-5d331bf3f3e9)
 ```
 
 ## Why "Transform zoom" style doesn't work on my device where in Studio simulator (Run button) it works?
