@@ -73,15 +73,15 @@ Yes. You will need [eez-framework](https://github.com/eez-open/eez-framework) li
 
 [Check this.](https://github.com/eez-open/studio/issues/311#issuecomment-1986932418)
 
-## Why font is not visible on my device where in Studio simulator (Run button) is visible?
+## Why system font is not visible on my device where in Studio simulator (Run button) is visible?
 
-You need to enable fonts in lv_conf.h:
+You need to enable fonts in `lv_conf.h`:
 
 ![image](https://github.com/eez-open/studio/assets/449788/b34a7110-8eac-4f73-bdb2-5d331bf3f3e9)
 
 ## Why "Transform zoom" style doesn't work on my device where in Studio simulator (Run button) it works?
 
-Not all hardware supports all the features available in LVGL. This depends on display driver capabilities and `lv_conf.h` settings. Please, ask the question on [LVGL forum](https://forum.lvgl.io/) about your hardware platform capabilities.
+Not all hardware supports all the features available in LVGL. This depends on display driver capabilities and/or `lv_conf.h` settings. Please, ask the question on [LVGL forum](https://forum.lvgl.io/) about your hardware platform capabilities.
 
 # Dashboard
 
