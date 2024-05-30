@@ -115,7 +115,7 @@ int getSliderVar() {
 
 ## How to set value of integer flow variable in my C++ code?
 
-First read [the previous question](https://github.com/eez-open/studio/wiki/Q&A#how-to-get-value-of-integer-flow-variable-in-my-c-code). Now, to set global variable use:
+First read [the previous question](https://github.com/eez-open/studio/wiki/Q&A#how-to-get-value-of-integer-flow-variable-in-my-c-code). Now, to set integer global variable use:
 
 ```
 flow::setGlobalVariable(FLOW_GLOBAL_VARIABLE_SLIDER_VAR, slider_var);
