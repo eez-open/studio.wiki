@@ -83,7 +83,7 @@ You need to enable fonts in `lv_conf.h`:
 
 Not all hardware supports all the features available in LVGL. This depends on display driver capabilities and/or `lv_conf.h` settings. Please, ask the question on [LVGL forum](https://forum.lvgl.io/) about your hardware platform capabilities.
 
-## How to get value of integer flow variable in my C++ code?
+## How to get value of flow variable in my C++ code?
 
 Let say you have flow variable called `slider_var`. In your `vars.h` file you will have:
 
@@ -96,7 +96,6 @@ enum FlowGlobalVariables {
 Here is how you can access this integer value from C++ (or INO file if you are on Arduino):
 
 ```
-
 ...
 
 #include "ui.h"
@@ -113,12 +112,32 @@ int getSliderVar() {
 
 ```
 
-## How to set value of integer flow variable in my C++ code?
-
-First read [the previous question](https://github.com/eez-open/studio/wiki/Q&A#how-to-get-value-of-integer-flow-variable-in-my-c-code). Now, to set integer global variable use:
+For other C++ variable types (`bool`, `const char *`, `float` and `double`):
 
 ```
-flow::setGlobalVariable(FLOW_GLOBAL_VARIABLE_SLIDER_VAR, slider_var);
+flow::getGlobalVariable(FLOW_GLOBAL_VARIABLE_MY_VAR).getBoolean();
+flow::getGlobalVariable(FLOW_GLOBAL_VARIABLE_MY_VAR).getString();
+flow::getGlobalVariable(FLOW_GLOBAL_VARIABLE_MY_VAR).getFloat();
+flow::getGlobalVariable(FLOW_GLOBAL_VARIABLE_MY_VAR).getDouble();
+```
+
+## How to set value of integer flow variable in my C++ code?
+
+First read [the previous question](https://github.com/eez-open/studio/wiki/Q&A#how-to-get-value-of-integer-flow-variable-in-my-c-code). 
+
+Now, to set integer global variable use:
+
+```
+flow::setGlobalVariable(FLOW_GLOBAL_VARIABLE_SLIDER_VAR, IntegerValue(slider_var));
+```
+
+For other C++ variable types (`bool`, `const char *`, `float` and `double`):
+
+```
+flow::setGlobalVariable(FLOW_GLOBAL_VARIABLE_MY_VAR, BooleanValue(my_var));
+flow::setGlobalVariable(FLOW_GLOBAL_VARIABLE_MY_VAR, StringValue(my_var));
+flow::setGlobalVariable(FLOW_GLOBAL_VARIABLE_MY_VAR, FloatValue(my_var));
+flow::setGlobalVariable(FLOW_GLOBAL_VARIABLE_MY_VAR, DoubleValue(my_var));
 ```
 
 # Dashboard
