@@ -140,6 +140,10 @@ flow::setGlobalVariable(FLOW_GLOBAL_VARIABLE_MY_VAR, FloatValue(my_var));
 flow::setGlobalVariable(FLOW_GLOBAL_VARIABLE_MY_VAR, DoubleValue(my_var));
 ```
 
+## How to reduce memory consumption when EEZ Flow is used?
+
+[Check this](https://github.com/eez-open/studio/issues/277)
+
 # Dashboard
 
 ## Can I work with JSON?
