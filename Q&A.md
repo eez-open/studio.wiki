@@ -144,6 +144,10 @@ flow::setGlobalVariable(FLOW_GLOBAL_VARIABLE_MY_VAR, DoubleValue(my_var));
 
 [Check this](https://github.com/eez-open/studio/issues/277)
 
+# Is there any ESP32 example using esp-idf?
+
+https://github.com/eez-open/esp32-lvgl-eez-demo
+
 # Dashboard
 
 ## Can I work with JSON?
