@@ -12,6 +12,16 @@ With EEZ Flow you can implement basic logic of your application, like changing s
 
 If you don't want to use EEZ-Flow you can still define variables that can update Widget content and user actions that can be attached to event handlers. 
 
+## How to integrate with my existing C/C++ project?
+
+- Build the project with EEZ Studio - there is a Build icon in toolbar.
+
+  Source files will be placed by default in folder `src/ui` relative to the your `eez-project` file. This can be changed in "Settings - Build".
+
+- Add generated source files into your project C++ project. If EEZ Flow is used then C++ compilation is required.
+- During setup, after `lv_init()`, call `ui_init()` declared in `src/ui/ui.h`
+- During loop, after `lv_task_handler()` or `lv_timer_handler()`, call  `ui_tick()`
+
 ## How variables and user actions works in project **without** EEZ Flow?
 
 Check the [native-interface-lvgl-no-flow](https://github.com/eez-open/native-interface-lvgl-no-flow) example. There is a Readme file with the explanations:
