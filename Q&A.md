@@ -155,11 +155,11 @@ flow::setGlobalVariable(FLOW_GLOBAL_VARIABLE_MY_VAR, DoubleValue(my_var));
 
 [Check this](https://github.com/eez-open/studio/issues/277)
 
-# Is there any ESP32 example using esp-idf?
+## Is there any ESP32 example using esp-idf?
 
 https://github.com/eez-open/esp32-lvgl-eez-demo
 
-# LVGL 9.x image build errors
+## LVGL 9.x image build errors
 
 If you are getting build errors (like: `Error generating bitmap 'ui_image_xxx.c' file: Error spawn python ENOENT
 `) regarding image conversion:
@@ -167,6 +167,10 @@ If you are getting build errors (like: `Error generating bitmap 'ui_image_xxx.c'
 ![image](https://github.com/user-attachments/assets/4b249a14-a493-4e79-a13d-b6053e78cd61)
 
 Then [check this](https://github.com/eez-open/studio/issues/311#issuecomment-1986932418) and [this](https://github.com/eez-open/studio/issues/346#issuecomment-2365164133).
+
+## Is there a way to extract LVGL event data (for example: event code, target, user data, key, ...) using EEZ Flow?
+
+Yes, [check this](https://github.com/eez-open/studio/issues/510).
 
 # Dashboard
 
