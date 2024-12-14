@@ -172,6 +172,10 @@ Then [check this](https://github.com/eez-open/studio/issues/311#issuecomment-198
 
 Yes, [check this](https://github.com/eez-open/studio/issues/510).
 
+## How can we read and write to the user properties in a native user action?
+
+[Check this.](https://github.com/eez-open/studio/issues/527#issuecomment-2543321997)
+
 # Dashboard
 
 ## Can I work with JSON?
