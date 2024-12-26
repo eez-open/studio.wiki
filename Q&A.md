@@ -176,6 +176,10 @@ Yes, [check this](https://github.com/eez-open/studio/issues/510).
 
 [Check this.](https://github.com/eez-open/studio/issues/527#issuecomment-2543321997)
 
+## Video tutorial: ARDUINO IDE + ESP32 + TFT LCD Touchscreen + LVGL + EEZ Studio | Getting started EEZ Studio and ESP32
+
+https://www.youtube.com/watch?v=4k013Crfce8
+
 # Dashboard
 
 ## Can I work with JSON?
