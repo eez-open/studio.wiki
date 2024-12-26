@@ -180,6 +180,8 @@ Yes, [check this](https://github.com/eez-open/studio/issues/510).
 
 https://www.youtube.com/watch?v=4k013Crfce8
 
+![image](https://github.com/user-attachments/assets/d9fd2250-e945-4d2e-b52d-dbef38ff8b50)
+
 # Dashboard
 
 ## Can I work with JSON?
