@@ -186,6 +186,10 @@ https://www.youtube.com/watch?v=4k013Crfce8
 
 [Check this.](https://github.com/eez-open/studio/issues/706)
 
+# Is there support for the async native user actions?
+
+[Check this.](https://github.com/eez-open/studio/issues/730)
+
 # Dashboard
 
 ## Can I work with JSON?
