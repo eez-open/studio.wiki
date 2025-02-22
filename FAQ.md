@@ -182,6 +182,12 @@ https://www.youtube.com/watch?v=4k013Crfce8
 
 ![image](https://github.com/user-attachments/assets/d9fd2250-e945-4d2e-b52d-dbef38ff8b50)
 
+## Video tutorial: Getting Started with the 4.3-inch Capacitive-touch ESP32 Sunton Display
+
+https://www.youtube.com/watch?v=VDcTMJfoDc8
+
+![image](https://github.com/user-attachments/assets/0a798442-9813-4a4b-b28a-7c1cbbb917e0)
+
 # What if there is not enough memory on my device to keep all the screens in the memory all the time?
 
 [Check this.](https://github.com/eez-open/studio/issues/706)
