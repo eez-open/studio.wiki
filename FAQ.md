@@ -196,6 +196,12 @@ https://www.youtube.com/watch?v=VDcTMJfoDc8
 
 [Check this.](https://github.com/eez-open/studio/issues/730)
 
+# Is there any example for the M5Stack Core2 family?
+
+A simple example of GUI on the M5-core2 family using LVGL and EEZ Studio:
+
+https://github.com/bourdin/LVGL-PlatformIO-EEZStudio-Example
+
 # Dashboard
 
 ## Can I work with JSON?
