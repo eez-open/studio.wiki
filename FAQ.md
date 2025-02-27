@@ -202,6 +202,10 @@ A simple example of GUI on the M5-core2 family using LVGL and EEZ Studio:
 
 https://github.com/bourdin/LVGL-PlatformIO-EEZStudio-Example
 
+# Are LVGL groups supported?
+
+Yes, [check this](https://github.com/eez-open/studio/issues/229).
+
 # Dashboard
 
 ## Can I work with JSON?
