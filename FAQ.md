@@ -202,6 +202,10 @@ A simple example of GUI on the M5-core2 family using LVGL and EEZ Studio:
 
 https://github.com/bourdin/LVGL-PlatformIO-EEZStudio-Example
 
+# Is there any example for the Renesas RZ/G family?
+
+[Develop LVGL GUI applications using EEZ Studio](https://renesas-rz.github.io/rzg_hmi_sdk/latest/wiki/lvgl_develop-gui-using-eez-studio/#develop-lvgl-gui-applicaitons-using-eez-studio)
+
 # Are LVGL groups supported?
 
 Yes, [check this](https://github.com/eez-open/studio/issues/229).
